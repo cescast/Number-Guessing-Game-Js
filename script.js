@@ -20,7 +20,7 @@ async function iniciarJuego() {
     await esperar(3000);
     let respuestaNumero = Number(prompt("Enter your choice:"));
 
-    // Usamos isNaN() para atrapar letras o texto inválido
+    // Usamos isNaN() para letras o texto inválido
     while (isNaN(respuestaNumero) || respuestaNumero > 3 || respuestaNumero < 1) {
         console.log('You have to enter a number between 1 and 3!');
         await esperar(100);
@@ -69,7 +69,7 @@ async function iniciarJuego() {
         console.log(`Sorry! You've lost after ${intentosRealizados} attempts. The number was ${randomNumber}.`);
     }
 
-    // Preguntar y validar si quiere volver a jugar
+    
     await esperar(1000);
     let jugarOtraVez = prompt("Do you want to play again? yes // no")?.toLowerCase(); // To lower case convierte la respuesta en minusculas
 
@@ -81,9 +81,9 @@ async function iniciarJuego() {
 
     if (jugarOtraVez === "yes") {
         console.log('Perfect, new game started!');
-        iniciarJuego(); // Vuelve a empezar desde cero
+        iniciarJuego(); 
     } else {
-        console.log('Goodbye! Thanks for playing.'); // Despedida
+        console.log('Goodbye! Thanks for playing.'); 
     }
 }
 
